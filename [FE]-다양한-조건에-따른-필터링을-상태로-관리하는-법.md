@@ -2,7 +2,8 @@
 
 **HOW**: 각 query의 key와 value값을 상태로 관리하고 조합하여 서버에 queryString을 담아 GET 요청
 
-key와 value를 가지고 있는 querySet을 Recoil의 atom으로 관리하고, Selector 함수 내에서 Pipe 함수를 이용해 조합하여 query문을 만들었습니다.
+- key와 value를 가지고 있는 querySet을 Recoil의 atom으로 관리
+- Selector 함수 내에서 Pipe 함수를 이용해 조합하여 query문을 작성
 
 [코드](https://github.com/somedaycode/issue-tracker/blob/FE-dev/FE/issue-tracker/src/store/atoms/issueList.ts)
 
