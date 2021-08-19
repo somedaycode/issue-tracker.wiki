@@ -2,7 +2,7 @@
 
 **HOW?**
 
-자칫 복잡해질 수 있는 로직을 함수형 프로그래밍을 활용하여 깔끔하고 보기 쉬운 코드를 작성하였습니다.
+- 자칫 복잡해질 수 있는 로직을 함수형 프로그래밍을 활용하여 가독성이 높은 코드를 작성
 
 [코드](https://github.com/somedaycode/issue-tracker/blob/FE-dev/FE/issue-tracker/src/components/issues/tableMain/Issue.tsx)
 
